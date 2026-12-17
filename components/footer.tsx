@@ -5,6 +5,7 @@ const navigation = {
   main: [
     { name: "Menu", href: "/menu" },
     { name: "About", href: "/about" },
+    
     { name: "Reservations", href: "/reservations" },
     { name: "Events", href: "/events" },
     { name: "Contact", href: "/contact" },
